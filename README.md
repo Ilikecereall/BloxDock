@@ -10,6 +10,10 @@ Download **BloxDock-1.0.0.zip** from [GitHub Releases](https://github.com/Ilikec
 
 **Need your windows back?** Click **Restore all** or press **Ctrl+Alt+Shift+R**.
 
+## Contact
+
+Message **Ilikecereall** on Discord at **`cereall._`** for questions or feedback. For reproducible bugs and feature requests, use [GitHub Issues](https://github.com/Ilikecereall/BloxDock/issues/new/choose).
+
 BloxDock is an independent project and is not affiliated with Roblox Corporation.
 
 ## Build
