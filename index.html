@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BloxDock · Roblox window manager for Windows</title>
+<meta name="description" content="Organize open Roblox windows in Tabs, Grid or Focus. Download BloxDock for Windows and manage layouts, previews and audio.">
+<link rel="icon" href="src/Logo.png">
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 79% 18%,#113548,transparent 46%),#081423;color:#f2f9ff;font:16px/1.6 system-ui,sans-serif}
+main,nav,footer{width:min(1120px,90%);margin:auto}nav,footer,.brand,.actions,.controls{display:flex;align-items:center;gap:20px}nav,footer{padding:24px 0;border-bottom:1px solid #274055}
+a{color:#7cece5;text-underline-offset:4px}nav a,footer a{text-decoration:none}nav a:hover,footer a:hover{text-decoration:underline}.brand{gap:9px;color:white;font-weight:750;font-size:21px;margin-right:auto}
+.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:6%;padding:92px 0}h1,h2,h3{line-height:1.08;letter-spacing:-.045em;margin:0 0 16px}h1{font-size:clamp(46px,5.7vw,76px)}h2{font-size:36px}h3{font-size:22px}em{color:#54e6da;font-style:normal}p,small,footer{color:#b6cddd}p{margin:0 0 22px}.hero p{font-size:18px}.actions{flex-wrap:wrap;margin:28px 0 10px}.cta{padding:13px 20px;background:#54e6da;border-radius:10px;color:#062330;text-decoration:none;font-weight:750}.cta:hover{background:#a0fff5}
+figure{margin:0}.dock{border:1px solid #42647c;border-radius:18px;background:#10243a;padding:14px;box-shadow:0 24px 60px #0005}.controls{gap:6px;margin-bottom:14px}.controls img{margin-right:auto}button{font:inherit;font-size:14px;border:1px solid #375469;color:white;border-radius:8px;padding:6px 12px;background:#1a3048;cursor:pointer}button[aria-pressed=true],button:hover{color:#92f4eb;border-color:#54e6da;background:#16454f}
+#tiles{display:grid;gap:8px;aspect-ratio:1.62;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr}
+#tiles.focus{grid-template-columns:3fr 1fr;grid-template-rows:repeat(3,1fr)}.focus .tile:first-child{grid-row:span 3}#tiles.tabs{grid-template-columns:repeat(3,1fr);grid-template-rows:1fr 3fr}.tabs .tile:first-child{grid-area:2/1/3/4}
+.tile{position:relative;overflow:hidden;background:linear-gradient(165deg,#283d86,#ec9b91);border-radius:7px;min-height:0}.tile:nth-child(2){background:linear-gradient(125deg,#0c6674,#82ecc3)}.tile:nth-child(3){background:linear-gradient(130deg,#613f98,#efada4)}.tile:nth-child(4){background:linear-gradient(130deg,#244898,#6ac8f4)}
+.tile:before,.tile:after{content:"";position:absolute}.tile:before{width:19%;aspect-ratio:1;background:#ffedbe;border-radius:50%;right:18%;top:16%}.tile:after{inset:18% 0 0;background:#102949a8;clip-path:polygon(0 65%,25% 14%,52% 66%,75% 36%,100% 65%,100% 100%,0 100%)}.tile:nth-child(even):after{transform:scaleX(-1)}.tile span{position:absolute;bottom:6%;left:6%;z-index:1;font-weight:600;font-size:12px;text-shadow:0 1px 5px #000}figcaption{text-align:center;color:#aac5d6;font-size:14px;margin:14px 0}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;padding:38px 0;border-block:1px solid #294258}.features p{margin:0}section{padding:60px 0}details{border-bottom:1px solid #294258;padding:16px 0}summary{cursor:pointer;font-weight:650}details p{margin:12px 0 0}code{overflow-wrap:anywhere}footer{flex-wrap:wrap;justify-content:space-between;font-size:14px}
+@media(max-width:800px){.hero,.features{grid-template-columns:1fr;gap:32px}.hero{padding:50px 0}nav{gap:12px;font-size:14px}button{padding:5px 9px}.dock{padding:10px}.tile span{font-size:10px}}
+</style>
+</head>
+<body>
+<nav><a class="brand" href="./"><img src="src/Logo.png" width="38" alt="">BloxDock</a><a href="#help">FAQ</a><a href="https://github.com/Ilikecereall/BloxDock">GitHub ↗</a></nav>
+<main>
+<div class="hero">
+<div><h1>All your Roblox windows.<br><em>One dock.</em></h1>
+<p>Group open games, switch between live previews, and choose which session you hear. Save your layout for the next time you play.</p>
+<div class="actions"><a class="cta" href="https://github.com/Ilikecereall/BloxDock/releases/download/v1.0.0/BloxDock-1.0.0.zip">↓ Download for Windows</a><a href="https://github.com/Ilikecereall/BloxDock/releases/tag/v1.0.0">Release notes</a></div>
+<small>v1.0.0 · Windows 10 (1903+) or 11 · Portable ZIP</small></div>
+<figure><div class="dock"><div class="controls" role="group" aria-label="Try a layout"><img src="src/Logo.png" alt="" width="32"><button aria-pressed="false">Tabs</button><button aria-pressed="true">Grid</button><button aria-pressed="false">Focus</button></div>
+<div id="tiles" class="grid"><div class="tile"><span>Session 1</span></div><div class="tile"><span>Session 2</span></div><div class="tile"><span>Session 3</span></div><div class="tile"><span>Session 4</span></div></div></div>
+<figcaption>Interactive layout demo · Try Tabs, Grid or Focus</figcaption></figure>
+</div>
+<div class="features"><div><h3>Pick a view</h3><p>Play in a grid, switch tabs or keep one game large with a sidebar of live previews.</p></div><div><h3>Control the sound</h3><p>Mute individual games or let the audio follow whichever game you focus.</p></div><div><h3>Track each session</h3><p>See elapsed time, CPU and RAM side by side. Adjust preview quality to suit your PC.</p></div></div>
+<section id="help"><h2>Getting started</h2>
+<details open><summary>How do I install BloxDock?</summary><p>Extract the ZIP, run BloxDock.exe and open Roblox in windowed mode. Choose a view in the toolbar. To return your games to their original positions, click Restore all or press Ctrl+Alt+Shift+R.</p></details>
+<details><summary>Does it launch extra accounts?</summary><p>No. BloxDock organizes desktop player windows you already have open. It doesn’t ask for Roblox credentials.</p></details>
+<details><summary>What does optional anti-AFK do?</summary><p>When enabled, BloxDock can briefly focus a game and send Space or move your Windows cursor and click the center. It pauses when minimized or another app is in front. It’s off by default.</p></details>
+<details><summary>How can I verify the download?</summary><p>The executable is unsigned. Download from <a href="https://github.com/Ilikecereall/BloxDock/releases">GitHub Releases</a> and compare the ZIP’s SHA-256 with the value in the release notes. If you see a security alert, report the exact warning in <a href="https://github.com/Ilikecereall/BloxDock/issues">Issues</a>.</p></details>
+</section>
+</main>
+<footer><span>Made by Ilikecereall · Independent of Roblox Corporation.</span><a href="https://github.com/Ilikecereall/BloxDock/issues/new/choose">Get support ↗</a></footer>
+<script>
+const buttons=document.querySelectorAll('.controls button');
+for(const button of buttons)button.onclick=()=>{
+  for(const other of buttons)other.setAttribute('aria-pressed',String(other===button));
+  document.getElementById('tiles').className=button.textContent.toLowerCase();
+};
+</script>
+</body>
+</html>

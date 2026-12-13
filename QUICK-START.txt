@@ -1,0 +1,33 @@
+BloxDock 1.0.0 | Windows
+
+1. Extract the ZIP. Run BloxDock.exe from the extracted folder.
+2. Open Roblox in windowed mode. Run both apps at the same permission
+   level. BloxDock groups open desktop games; it doesn't launch them.
+3. Choose Tabs, Grid or Focus. Click a fitted preview to play, then
+   choose Back to dock. For interactive tiles, enable Play directly
+   in grid under Settings > Game windows.
+
+Need your windows back?
+Click Restore all or press Ctrl+Alt+Shift+R. Choose Resume docking to
+group the games again. Closing BloxDock normally also restores them.
+
+Where did BloxDock go?
+If you enabled Minimize to system tray, look for the teal B by the clock
+or under Show hidden icons. Click it to reopen, or right-click for Exit.
+
+Useful settings
+- Sessions shows running time, CPU and RAM. Select Anti-AFK next to a
+  session to override its action and interval until it is undocked.
+- Settings > Startup lets you pick a saved layout, start minimized or
+  open at Windows sign-in. Turn off sign-in launch before moving the EXE.
+- Under Game windows, enable notifications for closed windows and
+  disconnects reported in the window title.
+- Layouts saves your arrangement for the games you have open.
+- Audio lets you mute sessions or hear only the focused game.
+- Performance controls preview quality and shows optional CPU/RAM usage.
+- Anti-AFK is off by default. It can send Space or move the Windows
+  cursor and click the center of a game. Keep the dock or a docked game
+  in front. Click mode needs a playable view. Minimizing pauses it.
+
+Live previews require Windows 10 version 1903 or later, or Windows 11.
+Settings and recovery data are stored in %LOCALAPPDATA%\BloxDock.
