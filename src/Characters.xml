@@ -1,0 +1,65 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <!-- Portraits share a 200 x 200 canvas so the same art works in the
+       toolbar, theme picker and full-size window background. -->
+  <DrawingGroup x:Key="Rimuru Tempest">
+    <GeometryDrawing Brush="Transparent" Geometry="M0,0 H200 V200 H0Z"/>
+    <!-- Long, backlit hair and the dark Tempest coat. -->
+    <GeometryDrawing Brush="#375777" Geometry="M27,184 Q33,156 30,113 Q22,57 49,31 Q71,5 107,10 Q153,6 170,51 Q180,78 173,122 Q167,158 183,183 L160,174 168,191 138,180 69,186 46,194 48,179Z"/>
+    <GeometryDrawing Brush="#81C8EA" Geometry="M34,177 Q44,151 36,110 Q28,61 53,34 Q75,12 108,15 Q148,13 166,54 Q175,81 167,127 Q161,160 174,180 L152,166 153,184 124,173 62,180 65,165Z"/>
+    <GeometryDrawing Brush="#BCDFFD" Geometry="M39,116 Q23,37 84,19 Q53,36 47,80 L45,138Z M153,74 Q175,107 157,163 Q162,121 150,104Z"/>
+    <GeometryDrawing Brush="#1A2E43" Geometry="M25,200 Q29,168 67,155 L87,146 115,146 134,155 Q173,166 179,200Z"/>
+    <GeometryDrawing Brush="#FBE4D1" Geometry="M82,132 H116 L119,156 100,169 80,153Z"/>
+    <GeometryDrawing Brush="#5F7C94" Geometry="M31,200 L42,176 66,164 60,184 45,200Z M148,166 Q169,175 174,200 H158Z"/>
+    <GeometryDrawing Brush="#E9E1CE" Geometry="M50,164 L59,151 68,154 70,145 83,151 81,147 100,157 120,146 126,151 136,145 141,154 150,150 155,164 149,163 153,173 141,169 141,177 130,172 113,183 108,178 97,190 88,179 82,184 70,172 65,177 60,168 49,171Z"/>
+    <GeometryDrawing Brush="#FBE4D1" Geometry="M48,75 Q47,49 98,39 Q144,42 152,77 L146,111 Q141,140 102,153 Q76,147 58,129 Q48,113 48,75Z"/>
+    <!-- Gold irises under the swept fringe. -->
+    <GeometryDrawing Brush="#FFF8EB" Geometry="M58,99 Q72,87 88,100 Q80,117 65,111Z M110,98 Q125,85 142,93 Q139,110 121,111Z"/>
+    <GeometryDrawing Brush="#DD9A38" Geometry="M66,97 Q75,93 81,98 Q85,112 74,113 Q64,111 66,97Z M119,94 Q129,89 135,94 Q137,107 127,110 Q117,109 119,94Z"/>
+    <GeometryDrawing Brush="#493E49" Geometry="M71,97 Q74,94 77,97 L76,106 73,108Z M125,94 L130,93 129,102 126,105Z M55,95 Q70,86 88,97 L90,101 Q73,94 61,100Z M108,98 Q123,84 145,90 L141,96 Q127,91 109,101Z"/>
+    <GeometryDrawing Brush="White" Geometry="M69,98 h4 v4 h-4Z M121,95 h4 v4 h-4Z"/>
+    <GeometryDrawing Brush="#C4877B" Geometry="M90,129 Q100,133 111,126 Q101,136 90,130Z"/>
+    <GeometryDrawing Brush="#92D3F0" Geometry="M37,86 Q30,41 74,22 Q110,4 144,32 Q167,46 163,81 Q159,110 145,129 L146,87 140,67 Q134,85 121,93 L125,64 Q115,83 93,97 L99,73 Q91,88 80,92 L87,64 Q75,83 59,91 L61,76 Q55,92 51,123 L42,109 43,144 Q30,121 37,86Z"/>
+    <GeometryDrawing Brush="#CCEDFF" Geometry="M47,64 Q52,34 85,24 Q63,37 47,64Z M88,29 Q109,16 136,32 Q113,27 95,43Z"/>
+    <GeometryDrawing Brush="#6CA4CB" Geometry="M96,93 Q111,77 116,56 Q112,79 96,93Z M145,114 Q159,92 156,62 Q164,86 145,114Z M52,106 Q50,136 60,156 Q44,139 52,106Z"/>
+  </DrawingGroup>
+  <DrawingGroup x:Key="Naruto Uzumaki">
+    <GeometryDrawing Brush="Transparent" Geometry="M0,0 H200 V200 H0Z"/>
+    <GeometryDrawing Brush="#E47524" Geometry="M19,200 Q24,169 66,155 L84,147 116,147 138,156 Q177,167 183,200Z"/>
+    <GeometryDrawing Brush="#283440" Geometry="M35,182 Q49,159 71,156 L75,143 124,143 130,156 152,165 164,181 136,177 124,195 77,195 62,178Z"/>
+    <GeometryDrawing Brush="#F0A77D" Geometry="M79,131 H119 L121,151 102,165 78,151Z"/>
+    <GeometryDrawing Brush="#8E652B" Geometry="M32,92 L19,83 32,79 12,60 32,61 20,42 45,48 40,25 62,37 65,13 84,28 97,4 108,24 130,9 129,30 155,19 150,41 174,35 162,54 185,54 169,71 183,80 165,86 173,107 152,102 43,109Z"/>
+    <GeometryDrawing Brush="#FFD34D" Geometry="M38,92 L25,82 41,79 20,64 39,65 27,48 51,54 46,32 66,44 69,21 85,35 98,12 106,32 125,17 124,38 149,26 144,48 167,41 155,59 176,58 160,73 174,80 155,88 164,101 145,97 44,104Z"/>
+    <GeometryDrawing Brush="#FFD2A1" Geometry="M41,81 Q49,61 100,57 Q150,59 158,81 L154,99 Q169,87 166,108 Q162,119 152,119 Q144,145 103,157 Q63,150 50,123 Q36,122 33,106 Q32,93 44,99Z"/>
+    <GeometryDrawing Brush="#283440" Geometry="M36,61 Q97,45 161,59 L157,88 Q98,75 42,93Z M154,73 Q177,81 187,68 L180,84 193,87 Q172,94 155,86Z"/>
+    <GeometryDrawing Brush="#B7CFDB" Geometry="M57,61 Q97,53 143,59 L142,78 Q97,73 58,83Z"/>
+    <GeometryDrawing Brush="#4A5862" Geometry="M99,60 L104,57 101,62 Q110,61 109,67 Q109,73 99,74 L85,73 91,64 94,64 89,71 99,71 Q107,70 106,65 Q104,61 99,65 Q96,68 101,68 L101,70 Q94,71 95,66Z M61,64 h3 v3 h-3Z M136,62 h3 v3 h-3Z"/>
+    <GeometryDrawing Brush="#FFF7EA" Geometry="M57,100 Q71,92 87,103 Q77,116 62,110Z M113,101 Q129,88 146,95 Q141,111 122,111Z"/>
+    <GeometryDrawing Brush="#479FDA" Geometry="M66,98 Q77,94 81,101 Q81,115 71,112 Q65,110 66,98Z M122,96 Q133,90 138,95 Q139,109 129,110 Q121,109 122,96Z"/>
+    <GeometryDrawing Brush="#343944" Geometry="M55,97 Q71,89 88,100 L88,104 Q71,97 59,102Z M112,99 Q129,85 148,93 L144,97 Q128,92 112,103Z M71,100 h5 v7 h-5Z M128,96 h5 v7 h-5Z M48,115 L65,120 49,118Z M50,122 L67,125 52,126Z M56,130 L70,129 59,133Z M136,115 L154,108 151,113Z M135,121 L152,118 149,122Z M133,126 L148,127 144,130Z"/>
+    <GeometryDrawing Brush="#BF7864" Geometry="M80,133 Q101,141 124,124 Q112,148 91,141Z"/>
+    <GeometryDrawing Brush="#FFFAE9" Geometry="M84,134 Q105,140 120,129 Q104,145 84,134Z"/>
+    <GeometryDrawing Brush="#B7CFDB" Geometry="M98,170 h4 v30 h-4Z M96,169 h8 v8 h-8Z"/>
+  </DrawingGroup>
+  <DrawingGroup x:Key="Nezuko Kamado">
+    <GeometryDrawing Brush="Transparent" Geometry="M0,0 H200 V200 H0Z"/>
+    <GeometryDrawing Brush="#312838" Geometry="M20,195 Q28,165 28,124 Q16,76 39,40 Q55,11 94,13 Q148,1 167,55 Q180,96 167,128 Q166,163 185,191 L160,184 163,198Z"/>
+    <GeometryDrawing Brush="#794D4C" Geometry="M23,190 Q37,160 34,120 Q46,147 38,178 L49,169 44,195Z M153,120 Q171,145 163,155 Q161,172 177,189 L160,183 164,198 144,187Z"/>
+    <GeometryDrawing Brush="#DC8456" Geometry="M27,193 Q39,178 39,160 L41,181 51,171 44,195Z M154,163 Q157,181 171,188 L158,183 161,196 150,187Z"/>
+    <GeometryDrawing Brush="#493944" Geometry="M24,200 Q33,167 74,151 H123 Q163,155 182,200Z"/>
+    <GeometryDrawing Brush="#F2B6C2" Geometry="M59,200 L69,158 89,146 116,147 141,161 146,200Z"/>
+    <GeometryDrawing Brush="#C67C92" Geometry="M64,189 l15,-10 2,-15 4,14 14,8 -14,-4 -8,15 4,-15Z M127,181 l8,-12 1,11 8,6 -9,-3 -8,15 5,-15Z"/>
+    <GeometryDrawing Brush="#FCDFD1" Geometry="M47,73 Q56,41 104,39 Q152,41 156,80 L148,118 Q138,145 103,155 Q66,149 51,122Z"/>
+    <GeometryDrawing Brush="#FFF4EC" Geometry="M54,94 Q72,79 89,97 Q87,115 68,113 Q57,110 54,94Z M110,95 Q124,75 147,86 Q147,106 127,111 Q114,112 110,95Z"/>
+    <GeometryDrawing Brush="#DA829E" Geometry="M61,93 Q71,83 82,94 Q87,111 73,113 Q62,114 61,93Z M117,92 Q127,81 139,86 Q145,102 132,109 Q117,114 117,92Z"/>
+    <GeometryDrawing Brush="#553646" Geometry="M50,89 L56,91 Q71,78 88,92 L90,99 Q70,85 57,98Z M108,95 Q122,73 144,83 L151,78 147,90 Q128,82 111,99Z M69,93 l5,10 3,-11 -4,4Z M126,89 l5,11 3,-12 -4,4Z"/>
+    <GeometryDrawing Brush="#FFF6EB" Geometry="M62,94 h5 v5 h-5Z M120,91 h5 v5 h-5Z"/>
+    <GeometryDrawing Brush="#433444" Geometry="M35,99 Q23,63 49,35 Q70,9 104,16 Q149,11 164,54 Q173,80 156,122 L149,96 Q151,67 129,48 Q119,65 96,72 Q106,62 106,51 Q88,73 60,82 L72,65 Q55,80 45,123Z"/>
+    <GeometryDrawing Brush="#6A5060" Geometry="M40,75 Q41,36 82,24 Q53,42 40,75Z M111,25 Q143,23 156,54 Q137,35 111,25Z"/>
+    <GeometryDrawing Brush="#E99DB6" Geometry="M149,60 Q140,43 143,38 Q157,39 161,53 Q168,41 177,42 L174,60 163,65 176,78 167,82 157,66 145,77 141,70Z"/>
+    <GeometryDrawing Brush="#FFF0E5" Geometry="M154,56 L162,53 165,60 157,64Z"/>
+    <GeometryDrawing Brush="#77504A" Geometry="M45,108 L77,123 75,128 45,112Z M132,119 L153,103 151,110 134,126Z"/>
+    <GeometryDrawing Brush="#628251" Geometry="M62,118 Q60,115 67,115 L138,111 Q145,112 144,122 L142,132 69,138 Q61,138 62,130Z"/>
+    <GeometryDrawing Brush="#9CB579" Geometry="M66,119 L139,114 140,120 66,126Z"/>
+    <GeometryDrawing Brush="#425D48" Geometry="M72,116 l4,-1 1,22 -4,1Z M130,112 h4 l1,20 -4,1Z"/>
+  </DrawingGroup>
+</ResourceDictionary>
